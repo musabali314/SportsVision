@@ -1,0 +1,25 @@
+{
+  "model": "fullframe",
+  "sha256": "16366cd51c3f8f5c646bc1438d618c9d5ec3ce6be881ec49efcf52acbef526f1",
+  "candidate": "54818ff11660",
+  "accept": 0.08,
+  "entry": 0.85,
+  "move": 0.4,
+  "cut": 0.18,
+  "fill": true,
+  "classes": [
+    "football"
+  ],
+  "imagesize": 1920,
+  "input_hw": [
+    1088,
+    1920
+  ],
+  "views": 1,
+  "preprocessing": "letterbox 114 RGB NCHW float32 divided by 255",
+  "offline": true,
+  "floor": 0.025,
+  "top": 10,
+  "tile_fraction": null,
+  "nms": 0.4
+}
